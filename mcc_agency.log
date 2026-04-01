@@ -1,0 +1,99 @@
+2026-04-01 11:28:55,475 - MCC_Agency - WARNING - MODO SIMULACIÓN ACTIVADO. Las llamadas a APIs externas de Ads/Noticias serán mockeadas.
+2026-04-01 11:28:55,958 - MCC_Agency - ERROR - ❌ Error al conectar API de Google Ads: ('invalid_client: The OAuth client was not found.', {'error': 'invalid_client', 'error_description': 'The OAuth client was not found.'})
+Traceback (most recent call last):
+  File "C:\Users\User\gads\mcc_ai_app.py", line 61, in <module>
+    google_ads_client = GoogleAdsClient.load_from_dict(GOOGLE_ADS_CREDENTIALS)
+  File "C:\Users\User\AppData\Roaming\Python\Python313\site-packages\google\ads\googleads\client.py", line 297, in load_from_dict
+    kwargs: Dict[str, Any] = cls._get_client_kwargs(config_data)
+                             ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Roaming\Python\Python313\site-packages\google\ads\googleads\client.py", line 198, in _get_client_kwargs
+    "credentials": oauth2.get_credentials(config_data),
+                   ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Roaming\Python\Python313\site-packages\google\ads\googleads\oauth2.py", line 151, in get_credentials
+    return get_installed_app_credentials(
+        config_data.get("client_id"),
+    ...<2 lines>...
+        http_proxy=config_data.get("http_proxy"),
+    )
+  File "C:\Users\User\AppData\Roaming\Python\Python313\site-packages\google\ads\googleads\oauth2.py", line 56, in initialize_credentials_wrapper
+    credentials.refresh(Request())
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\User\AppData\Roaming\Python\Python313\site-packages\google\oauth2\credentials.py", line 412, in refresh
+    ) = reauth.refresh_grant(
+        ~~~~~~~~~~~~~~~~~~~~^
+        request,
+        ^^^^^^^^
+    ...<6 lines>...
+        enable_reauth_refresh=self._enable_reauth_refresh,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\User\AppData\Roaming\Python\Python313\site-packages\google\oauth2\reauth.py", line 370, in refresh_grant
+    _client._handle_error_response(response_data, retryable_error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Roaming\Python\Python313\site-packages\google\oauth2\_client.py", line 69, in _handle_error_response
+    raise exceptions.RefreshError(
+        error_details, response_data, retryable=retryable_error
+    )
+google.auth.exceptions.RefreshError: ('invalid_client: The OAuth client was not found.', {'error': 'invalid_client', 'error_description': 'The OAuth client was not found.'})
+2026-04-01 11:40:15,657 - MCC_Agency - WARNING - MODO SIMULACIÓN ACTIVADO. Las llamadas a APIs externas de Ads/Noticias serán mockeadas.
+2026-04-01 11:40:15,659 - MCC_Agency - ERROR - ❌ Error al conectar API de Google Ads: The specified login customer ID is invalid. It must be a ten digit number represented as a string, i.e. '1234567890'
+Traceback (most recent call last):
+  File "C:\Users\User\gads\mcc_ai_app.py", line 61, in <module>
+    google_ads_client = GoogleAdsClient.load_from_dict(GOOGLE_ADS_CREDENTIALS)
+  File "C:\Users\User\AppData\Roaming\Python\Python313\site-packages\google\ads\googleads\client.py", line 296, in load_from_dict
+    config_data: Dict[str, Any] = config.load_from_dict(config_dict)
+                                  ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Roaming\Python\Python313\site-packages\google\ads\googleads\config.py", line 77, in validation_wrapper
+    validate_dict(config_dict)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Roaming\Python\Python313\site-packages\google\ads\googleads\config.py", line 221, in validate_dict
+    validate_login_customer_id(str(config_data["login_customer_id"]))
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Roaming\Python\Python313\site-packages\google\ads\googleads\config.py", line 260, in validate_login_customer_id
+    _validate_customer_id(login_customer_id, "login")
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Roaming\Python\Python313\site-packages\google\ads\googleads\config.py", line 246, in _validate_customer_id
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: The specified login customer ID is invalid. It must be a ten digit number represented as a string, i.e. '1234567890'
+2026-04-01 11:42:31,164 - MCC_Agency - WARNING - MODO SIMULACIÓN ACTIVADO. Las llamadas a APIs externas de Ads/Noticias serán mockeadas.
+2026-04-01 11:42:31,165 - MCC_Agency - ERROR - ❌ Error al conectar API de Google Ads: The specified login customer ID is invalid. It must be a ten digit number represented as a string, i.e. '1234567890'
+Traceback (most recent call last):
+  File "C:\Users\User\gads\mcc_ai_app.py", line 61, in <module>
+    google_ads_client = GoogleAdsClient.load_from_dict(GOOGLE_ADS_CREDENTIALS)
+  File "C:\Users\User\AppData\Roaming\Python\Python313\site-packages\google\ads\googleads\client.py", line 296, in load_from_dict
+    config_data: Dict[str, Any] = config.load_from_dict(config_dict)
+                                  ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Roaming\Python\Python313\site-packages\google\ads\googleads\config.py", line 77, in validation_wrapper
+    validate_dict(config_dict)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Roaming\Python\Python313\site-packages\google\ads\googleads\config.py", line 221, in validate_dict
+    validate_login_customer_id(str(config_data["login_customer_id"]))
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Roaming\Python\Python313\site-packages\google\ads\googleads\config.py", line 260, in validate_login_customer_id
+    _validate_customer_id(login_customer_id, "login")
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Roaming\Python\Python313\site-packages\google\ads\googleads\config.py", line 246, in _validate_customer_id
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: The specified login customer ID is invalid. It must be a ten digit number represented as a string, i.e. '1234567890'
+2026-04-01 11:47:42,824 - MCC_Agency - WARNING - MODO SIMULACIÓN ACTIVADO. Las llamadas a APIs externas de Ads/Noticias serán mockeadas.
+2026-04-01 11:47:43,279 - MCC_Agency - ERROR - ❌ Error al conectar API de Google Ads: ('unauthorized_client: Unauthorized', {'error': 'unauthorized_client', 'error_description': 'Unauthorized'})
+2026-04-01 11:47:44,181 - MCC_Agency - INFO - Arrancando el servidor de la Agencia IA...
+2026-04-01 11:49:31,448 - MCC_Agency - WARNING - MODO SIMULACIÓN ACTIVADO. Las llamadas a APIs externas de Ads/Noticias serán mockeadas.
+2026-04-01 11:49:32,397 - MCC_Agency - ERROR - ❌ Error al conectar API de Google Ads: ('unauthorized_client: Unauthorized', {'error': 'unauthorized_client', 'error_description': 'Unauthorized'})
+2026-04-01 11:49:34,365 - MCC_Agency - INFO - Arrancando el servidor de la Agencia IA...
+2026-04-01 11:49:35,036 - MCC_Agency - INFO - Petición recibida: GET /api/clients
+2026-04-01 11:55:06,542 - MCC_Agency - WARNING - MODO SIMULACIÓN ACTIVADO. Las llamadas a APIs externas de Ads/Noticias serán mockeadas.
+2026-04-01 11:55:07,531 - MCC_Agency - ERROR - ❌ Error al conectar API de Google Ads: ('unauthorized_client: Unauthorized', {'error': 'unauthorized_client', 'error_description': 'Unauthorized'})
+2026-04-01 11:55:10,498 - MCC_Agency - INFO - Arrancando el servidor de la Agencia IA...
+2026-04-01 11:55:15,769 - MCC_Agency - INFO - Petición recibida: GET /api/clients
+2026-04-01 11:58:48,761 - MCC_Agency - WARNING - MODO SIMULACIÓN ACTIVADO. Las llamadas a APIs externas de Ads/Noticias serán mockeadas.
+2026-04-01 11:58:49,213 - MCC_Agency - ERROR - ❌ Error al conectar API de Google Ads: ('unauthorized_client: Unauthorized', {'error': 'unauthorized_client', 'error_description': 'Unauthorized'})
+2026-04-01 11:58:50,182 - MCC_Agency - INFO - Arrancando el servidor de la Agencia IA...
+2026-04-01 12:08:37,774 - MCC_Agency - WARNING - MODO SIMULACIÓN ACTIVADO. Las llamadas a APIs externas de Ads/Noticias serán mockeadas.
+2026-04-01 12:08:38,206 - MCC_Agency - ERROR - ❌ Error al conectar API de Google Ads: ('unauthorized_client: Unauthorized', {'error': 'unauthorized_client', 'error_description': 'Unauthorized'})
+2026-04-01 12:08:39,089 - MCC_Agency - INFO - Arrancando el servidor de la Agencia IA...

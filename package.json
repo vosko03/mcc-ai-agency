@@ -1,0 +1,12 @@
+{
+  "name": "mcc-ai-app",
+  "version": "1.0.0",
+  "description": "Tailwind CSS build setup for MCC AI App",
+  "scripts": {
+    "build:css": "tailwindcss -i ./input.css -o ./static/output.css --minify",
+    "watch:css": "tailwindcss -i ./input.css -o ./static/output.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.1"
+  }
+}

@@ -1,0 +1,19 @@
+services:
+  app:
+    build: .
+    container_name: mcc_ai_agency
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./logs:/app/logs
+      # Opcional: montar static y templates para desarrollo en vivo
+      - ./static:/app/static
+      - ./templates:/app/templates
+    restart: unless-stopped
+    # Límites de recursos recomendados para evitar que la IA consuma todo el host
+    deploy:
+      resources:
+        limits:
+          memory: 1G

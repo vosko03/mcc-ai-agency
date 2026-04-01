@@ -1,0 +1,18 @@
+Python
+
+pycache/
+*.py[cod]
+.pytest_cache/
+venv/
+
+Secretos y Logs
+
+.env
+auth_token.json
+logs/
+*.log
+
+Docker
+
+.git
+.gitignore
